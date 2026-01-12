@@ -1,0 +1,20 @@
+Employee Information Document
+
+Name: Rahul Sharma
+Email: rahul.sharma@gmail.com
+Phone: +91 9876543210
+
+Government IDs:
+Aadhaar Number: 1234 5678 9012
+PAN Number: ABCDE1234F
+Driving License: MH12 202012345678
+
+Address:
+Flat No 21, Green Park Society
+Pune, Maharashtra – 411001
+
+Emergency Contact:
+Name: Anjali Sharma
+Phone: +91 9123456789
+Email: anjali.sharma@yahoo.com
+

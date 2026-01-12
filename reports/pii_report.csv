@@ -1,0 +1,14 @@
+File Name,PII Type,Detected Value
+sample.txt,Name,Rahul Sharma
+sample.txt,Email,rahul.sharma@gmail.com
+sample.txt,Phone,+91 9876543210
+sample.txt,Aadhaar Number,1234 5678 9012
+sample.txt,PAN Number,ABCDE1234F
+sample.txt,Driving License,MH12 202012345678
+sample.txt,Address Street,"Flat No 21, Green Park Society"
+sample.txt,Address City,Pune
+sample.txt,Address State,Maharashtra
+sample.txt,Address Zip Code,411001
+sample.txt,Emergency Contact Name,Anjali Sharma
+sample.txt,Emergency Phone,+91 9123456789
+sample.txt,Emergency Email,anjali.sharma@yahoo.com
